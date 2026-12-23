@@ -1,0 +1,5 @@
+Git having 3 stages
+1. Working Directory 
+2. Stagging Area 
+3. Repository
+
