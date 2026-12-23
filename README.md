@@ -24,4 +24,10 @@ Commands of Git:
 #It is used to know the changes b/w current and previous changes
 
 - git log
-#It is used to know the particular changes
+#It is used to know the particular changes(Authorization details)
+
+- git log --oneline
+#It is used to know the changes about check point
+
+-git shows HEAD
+#It is used to know present commit in HEAD
