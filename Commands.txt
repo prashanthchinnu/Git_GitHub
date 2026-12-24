@@ -1,3 +1,5 @@
+******Hello I am Learning Git Commands********
+
 Git having 3 stages
 1. Working Directory 
 2. Stagging Area 
@@ -40,5 +42,12 @@ Commands of Git:
 -git switch -c feature/login
 #It is used to open the file
 
--git switch main
+-git switch master
 #It is used to come back to master location
+
+-git merge feature/login
+#It is used to merge the file to master location
+
+-git log --oneline --decorate
+#
+
