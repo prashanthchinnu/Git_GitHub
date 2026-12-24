@@ -1,4 +1,4 @@
-
+HEAD
 
 
 Git having 3 stages
@@ -52,6 +52,6 @@ Commands of Git:
 #It is used to merge the file to master location
 
 -git log --oneline --decorate
-#
+#It is used to know the History
 >>>>>>> feature/commands
 
