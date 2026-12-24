@@ -31,3 +31,19 @@ Commands of Git:
 
 -git shows HEAD
 #It is used to know present commit in HEAD
+
+-git branch
+#It is used to know where we are 
+
+-git branch feature/login
+#It is used to create new branch(feature is the branch name/login is the destination)
+
+-git switch -c feature/login
+#It is used to open the file
+
+-git switch main
+#It is used to come back to master location
+
+
+
+
