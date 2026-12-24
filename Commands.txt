@@ -1,5 +1,6 @@
 HEAD
-
+######Helo Everyone, I am Learning Git now #######
+#Hello I am Learning Git Commands********
 
 Git having 3 stages
 1. Working Directory 
@@ -52,6 +53,6 @@ Commands of Git:
 #It is used to merge the file to master location
 
 -git log --oneline --decorate
-#It is used to know the History
+#
 >>>>>>> feature/commands
 
