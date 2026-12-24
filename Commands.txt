@@ -1,4 +1,5 @@
-###### Hello Everyone, I am Learning Git now #######
+
+
 
 Git having 3 stages
 1. Working Directory 
@@ -42,7 +43,15 @@ Commands of Git:
 -git switch -c feature/login
 #It is used to open the file
 
--git switch main
+-git switch master
 #It is used to come back to master location
 
+<<<<<<< HEAD
+=======
+-git merge feature/login
+#It is used to merge the file to master location
+
+-git log --oneline --decorate
+#
+>>>>>>> feature/commands
 
