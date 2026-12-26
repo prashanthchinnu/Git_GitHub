@@ -47,12 +47,20 @@ Commands of Git:
 -git switch master
 #It is used to come back to master location
 
-<<<<<<< HEAD
-=======
 -git merge feature/login
 #It is used to merge the file to master location
 
 -git log --oneline --decorate
-#
->>>>>>> feature/commands
+#It us used to check the history
+
+-git remote -v
+#To check the any information about remote Repository
+
+-git remote add origin https://github.com/prashanthchinnu/Git_GitHub.git(github url)
+#It used to create a new repository 
+# orgin is name of repository, you can use any name here instead of origin
+
+-git push -u origin master
+#It is used to push local repository changes into remote repository
+
 
