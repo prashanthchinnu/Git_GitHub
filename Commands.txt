@@ -63,4 +63,13 @@ Commands of Git:
 -git push -u origin master
 #It is used to push local repository changes into remote repository
 
+-git clone (github url name)
+#clone from github to local machine
+
+-git fetch origin
+#It is used to get the infromation about remote repository
+
+-git pull
+#It is used to fetch the information and clone the changes from remote repository to local repository
+
 
