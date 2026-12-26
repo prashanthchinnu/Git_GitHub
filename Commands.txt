@@ -67,6 +67,12 @@ Commands of Git:
 #It is used to get the infromation about remote repository
 
 -git pull
-#It is used to fetch the information and clone the changes from remote repository to local repository...
+#It is used to fetch the information and clone the changes from remote repository to local repository
+
+-git log master..origin/master --oneline
+#log is to get the history
+#master means local machine path name
+#origin/master means remote repository name
+#oneline means give it in oneline
 
 
