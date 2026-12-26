@@ -1,6 +1,3 @@
-HEAD
-######Helo Everyone, I am Learning Git now #######
-#Hello I am Learning Git Commands********
 
 Git having 3 stages
 1. Working Directory 
